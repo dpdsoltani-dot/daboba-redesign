@@ -14,6 +14,22 @@
   filter: drop-shadow(0 12px 12px rgba(48, 34, 20, 0.18));
 }
 
+.home-hero-art .arch {
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  padding: 1rem;
+}
+
+.home-hero-photo {
+  width: 140%;
+  max-width: none;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  filter: drop-shadow(0 12px 12px rgba(48, 34, 20, 0.18));
+}
+
 .home-page .site-header:not(.scrolled) {
   background: linear-gradient(180deg, rgba(8, 49, 31, 0.32), transparent);
 }
@@ -98,6 +114,7 @@
   .home-page .grid { grid-template-columns: 1fr; gap: 1rem; }
   .home-page .drink-art { height: 245px; }
   .home-page .home-shop-photo { width: 125%; }
+  .home-page .home-hero-photo { width: 125%; }
   .home-page .hours { font-size: 0.9rem; }
   .home-page .hours td { padding: 0.45rem 0.2rem; }
 }
