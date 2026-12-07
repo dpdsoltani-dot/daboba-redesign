@@ -7,10 +7,16 @@ Everyone fills in **their own** section, on their own branch.
 |---|---|---|
 | Claude | Starter template: page layout, shared design (`styles.css`), header/footer, GSAP + Lenis animations, team task sheet | |
 
-## Analyst: [name]
+
+## Analyst: George Akande
+
 | Tool | What I asked for | What I tested / changed myself |
 |---|---|---|
-| | | |
+| ChatGPT (GPT-6.2) | Help identify three problems with the original DaBoba website and propose solutions. | Reviewed the original website, captured screenshots, and selected three problems supported by visual evidence. |
+| ChatGPT (GPT-6.2) | Help integrate Google Maps and a directions button into the Visit page. | Added the generated HTML to the existing team template. |
+| ChatGPT (GPT-6.2) | Help create an interactive FAQ section using HTML and CSS that matches our team's design. | Integrated the code into visit.html and tested each FAQ question individually. |
+| ChatGPT (GPT-6.2) | Help implement JavaScript that automatically closes the previous FAQ when another question is opened. | Reviewed the JavaScript and its use of event listeners and conditional statements. |
+| ChatGPT (GPT-6.2) | Provide guidance on GitHub branches, commits, and project integration. | Managed my individual branch and committed and pushed my changes through GitHub Desktop. |
 
 ## Designer: [name]
 | Tool | What I asked for | What I tested / changed myself |
