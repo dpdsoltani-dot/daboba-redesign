@@ -1,0 +1,127 @@
+.finder-hero {
+  padding-block: 7.5rem 5rem;
+}
+
+.finder-section {
+  padding-block: 3.5rem;
+  scroll-margin-top: 4rem;
+}
+
+.finder-card {
+  max-width: 47rem;
+  margin-inline: auto;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+}
+
+.finder-card:hover {
+  transform: none;
+  box-shadow: var(--shadow);
+}
+
+.finder-card [hidden] {
+  display: none;
+}
+
+.finder-card .finder-kicker {
+  color: var(--green);
+  font-size: 0.88rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.finder-card progress {
+  display: block;
+  width: 100%;
+  height: 0.65rem;
+  accent-color: var(--green);
+  margin-bottom: 1.4rem;
+}
+
+.finder-card h2 {
+  font-size: clamp(1.55rem, 4vw, 2.2rem);
+  overflow-wrap: anywhere;
+}
+
+.finder-choices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.finder-choices .btn {
+  justify-content: center;
+  text-align: center;
+  min-height: 3rem;
+}
+
+.finder-secondary {
+  border-color: var(--green);
+  color: var(--green);
+  background: transparent;
+}
+
+.finder-secondary:hover {
+  background: var(--green-soft);
+}
+
+#finder-back {
+  margin-top: 1rem;
+}
+
+.finder-card :is(a, button, h2):focus-visible {
+  outline: 3px solid var(--green);
+  outline-offset: 3px;
+}
+
+.finder-hero .btn:focus-visible {
+  outline: 3px solid var(--cream);
+  outline-offset: 3px;
+}
+
+.finder-result {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.finder-result .drink-art {
+  height: 13rem;
+  margin: 0;
+}
+
+.finder-card .finder-prices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.1rem;
+  margin-top: 0.7rem;
+  color: var(--brown);
+  font-weight: 700;
+}
+
+.finder-card .finder-caffeine {
+  margin-top: 0.65rem;
+  font-size: 0.9rem;
+}
+
+.finder-result-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 1.15rem;
+}
+
+.finder-specials .drink-art {
+  height: 10rem;
+}
+
+@media (max-width: 580px) {
+  .finder-choices,
+  .finder-result {
+    grid-template-columns: 1fr;
+  }
+
+  .finder-result .drink-art {
+    height: 10rem;
+  }
+}
