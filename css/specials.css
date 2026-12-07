@@ -111,6 +111,10 @@
   margin-top: 1.15rem;
 }
 
+.finder-specials .drink-art {
+  height: 10rem;
+}
+
 @media (max-width: 580px) {
   .finder-choices,
   .finder-result {
