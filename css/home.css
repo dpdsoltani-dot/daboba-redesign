@@ -13,3 +13,82 @@
   object-position: center;
   filter: drop-shadow(0 12px 12px rgba(48, 34, 20, 0.18));
 }
+
+.home-page .site-header:not(.scrolled) {
+  background: linear-gradient(180deg, rgba(8, 49, 31, 0.32), transparent);
+}
+
+.home-page .hero {
+  padding-top: 9.5rem;
+  padding-bottom: 8rem;
+}
+
+.home-page .hero-copy { max-width: 39rem; }
+.home-page .hero .eyebrow { color: var(--gold-soft); }
+.home-page .hero h1 { letter-spacing: -0.035em; }
+.home-page .hero h1 .squiggle { color: var(--gold-soft); }
+
+.home-page .section { padding-block: 5.75rem; }
+.home-page .section-head { margin-bottom: 3rem; }
+.home-page .section-head h2 { letter-spacing: -0.025em; }
+
+.home-page .grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.home-page .grid > .card {
+  display: flex;
+  flex-direction: column;
+}
+
+.home-page .drink-art {
+  height: 230px;
+  padding: 0.65rem;
+  border-radius: 20px;
+  background: radial-gradient(ellipse at center, #fffdf8, #efe4d2);
+  place-items: center;
+}
+
+.home-page .drink-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  filter: drop-shadow(0 9px 10px rgba(48, 34, 20, 0.12));
+  transition: transform 0.35s ease;
+}
+
+.home-page .card:hover .drink-art img { transform: scale(1.045) translateY(-2px); }
+.home-page .grid > .card .price { margin-top: auto; padding-top: 0.85rem; }
+.home-page .panel { box-shadow: 0 24px 55px rgba(8, 49, 31, 0.16); }
+
+.home-page a:focus-visible,
+.home-page button:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 4px;
+}
+
+@media (max-width: 860px) {
+  .home-page .hero { padding: 8rem 0 7rem; }
+  .home-page .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 560px) {
+  .home-page .container { width: min(100% - 2rem, var(--max)); }
+  .home-page .hero { padding: 7.5rem 0 6rem; }
+  .home-page .hero-actions .btn { justify-content: center; }
+  .home-page .section { padding-block: 4rem; }
+  .home-page .grid { grid-template-columns: 1fr; gap: 1rem; }
+  .home-page .drink-art { height: 245px; }
+  .home-page .home-shop-photo { width: 125%; }
+  .home-page .hours { font-size: 0.9rem; }
+  .home-page .hours td { padding: 0.45rem 0.2rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-page .drink-art img { transition: none; }
+  .home-page .card:hover,
+  .home-page .card:hover .drink-art img,
+  .home-page .btn:hover { transform: none; }
+}

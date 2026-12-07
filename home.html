@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="css/home.css">
 </head>
-<body>
+<body class="home-page">
   <!-- Reusable drawings: use them with <svg><use href="#cup"/></svg> -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="cup" viewBox="0 0 120 180">
@@ -39,8 +39,8 @@
         <span class="logo-word">DABOBA</span>
         <span class="logo-sub">Kearny Mesa</span>
       </a>
-      <button class="nav-toggle" aria-expanded="false" aria-label="Open menu">☰</button>
-      <ul class="nav-links">
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation" aria-label="Toggle navigation menu">☰</button>
+      <ul class="nav-links" id="primary-navigation">
         <li><a href="index.html">Project</a></li>
         <li><a href="home.html" aria-current="page">Home</a></li>
         <li><a href="#specials">Specials</a></li>
