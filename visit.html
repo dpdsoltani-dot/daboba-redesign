@@ -9,6 +9,47 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+
+
+<style>
+    .faq-list {
+        max-width: 800px;
+        margin: 0 auto;
+        display: grid;
+        gap: 15px;
+    }
+
+    .faq-item {
+        padding: 20px;
+        border-radius: 15px;
+    }
+
+    .faq-item summary {
+        cursor: pointer;
+        font-weight: 700;
+        color: var(--green);
+    }
+
+    .faq-item p {
+        margin-top: 15px;
+        line-height: 1.6;
+    }
+
+    .faq-item[open] {
+        border: 2px solid var(--gold);
+        background-color: var(--green-soft);
+    }
+
+    .faq-item summary:hover {
+        color: var(--green-dark);
+    }
+
+    .faq-item summary:focus-visible {
+        outline: 2px solid var(--green);
+        outline-offset: 4px;
+    }
+</style>
+
 </head>
 <body>
   <!-- Reusable drawings: use them with <svg><use href="#cup"/></svg> -->
@@ -101,7 +142,50 @@
           <span class="eyebrow">FAQ</span>
           <h2>Questions? We've got answers</h2>
         </div>
-        <div class="todo reveal"><strong>Analyst: build here</strong> 5–6 questions that open and close when clicked (sweetness levels, dairy-free options, caffeine, parking, online ordering, loyalty points…).</div>
+        
+<div class="faq-list reveal">
+
+    <details class="card faq-item">
+        <summary>What are your operating hours?</summary>
+        <p>Monday – Thursday: 11 AM – 9:30 PM<br>
+           Friday – Saturday: 11 AM – 10:30 PM<br>
+           Sunday: 11 AM – 10 PM</p>
+    </details>
+
+    <details class="card faq-item">
+        <summary>Can I customize my drink?</summary>
+        <p>Ask the shop about available sweetness levels,
+           ice levels, and topping options.</p>
+    </details>
+
+    <details class="card faq-item">
+        <summary>Can I order online?</summary>
+        <p>Yes! Visit the
+           <a href="https://www.dabobakearnymesa.com/">
+               official DaBoba website
+           </a> for online ordering.</p>
+    </details>
+
+    <details class="card faq-item">
+        <summary>Are dairy-free options available?</summary>
+        <p>Contact the shop directly to confirm available
+           dairy-free alternatives.</p>
+    </details>
+
+    <details class="card faq-item">
+        <summary>How do I earn loyalty points?</summary>
+        <p>Place your order using your Clover account
+           to earn loyalty reward points.</p>
+    </details>
+
+    <details class="card faq-item">
+        <summary>Where are you located?</summary>
+        <p>4411 Mercury St., Suite 105B,
+           San Diego, CA 92111.
+           Use the map above to get directions.</p>
+    </details>
+
+</div>
       </div>
     </section>
   </main>
