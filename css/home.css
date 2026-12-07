@@ -31,6 +31,8 @@
 .home-page .section { padding-block: 5.75rem; }
 .home-page .section-head { margin-bottom: 3rem; }
 .home-page .section-head h2 { letter-spacing: -0.025em; }
+.home-page .section .eyebrow { color: var(--brown); }
+.home-page .panel .eyebrow { color: var(--gold-soft); }
 
 .home-page .grid {
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -65,8 +67,22 @@
 
 .home-page a:focus-visible,
 .home-page button:focus-visible {
-  outline: 3px solid var(--gold);
-  outline-offset: 4px;
+  outline: 3px solid var(--green-dark);
+  outline-offset: 3px;
+}
+
+.home-page .site-header:not(.scrolled) a:focus-visible,
+.home-page .site-header:not(.scrolled) button:focus-visible,
+.home-page .hero a:focus-visible,
+.home-page .panel a:focus-visible,
+.home-page .site-footer a:focus-visible {
+  outline-color: var(--gold-soft);
+}
+
+.home-page .site-footer h2 {
+  margin-bottom: 0.6em;
+  color: var(--gold);
+  font-size: 1.1rem;
 }
 
 @media (max-width: 860px) {
