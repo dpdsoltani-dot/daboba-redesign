@@ -65,6 +65,25 @@
 
     <section class="section">
       <div class="container">
+        <div id="menu-controls" hidden>
+          <label for="drink-search">Search drinks</label>
+          <input id="drink-search" type="search" placeholder="Search drinks…">
+          <fieldset class="menu-filters">
+            <legend>Filter by category</legend>
+            <div class="menu-chips">
+              <button type="button" data-filter="all" aria-pressed="true">All drinks</button>
+              <button type="button" data-filter="brown-sugar" aria-pressed="false">Brown Sugar</button>
+              <button type="button" data-filter="milk-tea" aria-pressed="false">Milk Tea</button>
+              <button type="button" data-filter="cheese-tea" aria-pressed="false">Cheese Tea</button>
+              <button type="button" data-filter="fresh-tea" aria-pressed="false">Fresh Tea</button>
+              <button type="button" data-filter="fruit-tea" aria-pressed="false">Fruit Tea</button>
+              <button type="button" data-filter="km-special" aria-pressed="false">Kearny Mesa Specials</button>
+              <button type="button" data-filter="yogurt-frappe" aria-pressed="false">Yogurts & Frappes</button>
+            </div>
+          </fieldset>
+          <p id="menu-count" role="status"></p>
+          <p id="menu-empty" hidden>No drinks found. Try another search or choose All drinks.</p>
+        </div>
         <section class="menu-group" data-category="brown-sugar">
           <h2>Brown Sugar</h2>
           <div class="grid">
