@@ -1,0 +1,61 @@
+#menu-controls {
+  padding: clamp(1rem, 3vw, 2rem);
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+
+#menu-controls label, .menu-filters legend {
+  display: block;
+  font-weight: 700;
+  margin-bottom: .5rem;
+}
+
+#drink-search {
+  width: 100%;
+  max-width: 38rem;
+  padding: .8rem 1rem;
+  border: 1px solid var(--muted);
+  border-radius: .75rem;
+  background: white;
+  font: inherit;
+}
+
+.menu-filters {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  margin: 1rem 0;
+}
+
+.menu-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+
+.menu-chips button {
+  min-height: 44px;
+  padding: .5rem 1rem;
+  border: 1px solid var(--green);
+  border-radius: 2rem;
+  background: var(--card);
+  color: var(--green-dark);
+  font: inherit;
+  cursor: pointer;
+}
+
+.menu-chips button[aria-pressed="true"] {
+  background: var(--green);
+  color: white;
+}
+
+#menu-controls :focus-visible {
+  outline: 3px solid var(--green-dark);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px var(--gold);
+}
+
+.menu-group { margin-top: 2.5rem; }
+.menu-group h2 { margin-bottom: 1rem; }
+.menu-item .price { margin-top: .75rem; }
+#menu-count { margin: 0; }

@@ -17,10 +17,10 @@ Everyone fills in **their own** section, on their own branch.
 |---|---|---|
 | | | |
 
-## Developer: [name]
+## Developer: Avishka Wickramaratna
 | Tool | What I asked for | What I tested / changed myself |
 |---|---|---|
-| | | |
+| OpenAI Codex | Build the searchable drink menu, check the filters in Chrome, and push my developer branch. | Codex ran the browser checks. Personal testing and changes have not been recorded. |
 
 ## Content Specialist: [name]
 | Tool | What I asked for | What I tested / changed myself |
