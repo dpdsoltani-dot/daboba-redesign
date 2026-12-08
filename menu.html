@@ -59,7 +59,7 @@
       <div class="container">
         <span class="eyebrow">Our menu</span>
         <h1>Find your <span class="squiggle">new favorite</span></h1>
-        <p>Search by name or filter by category.</p>
+        <p>Find a drink, choose your size, and add it to your demo order.</p>
       </div>
       <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0,35 C240,80 480,0 720,28 C960,56 1200,8 1440,35 L1440,70 L0,70 Z" fill="#f7f1e7"/></svg>
     </section>
@@ -67,6 +67,7 @@
     <section class="section">
       <div class="container">
         <div id="menu-controls" hidden>
+          <button class="btn btn-green cart-launch" id="view-cart" type="button" aria-haspopup="dialog">View cart · 0 · $0.00</button>
           <label for="drink-search">Search drinks</label>
           <input id="drink-search" type="search" placeholder="Search drinks…">
           <fieldset class="menu-filters">
@@ -206,7 +207,7 @@
             </article>
             <article class="card menu-item">
               <h3>Fresh Fruit Green Tea</h3>
-              <p>Peach, lychee, mango, orange, strawberry or grapefruit</p>
+              <p class="flavor-choices">Peach, lychee, mango, orange, strawberry or grapefruit</p>
               <p class="price">M $4.95 · L $5.95</p>
             </article>
           </div>
@@ -284,6 +285,17 @@
         </section>
       </div>
     </section>
+    <dialog id="order-cart" aria-labelledby="cart-title" data-lenis-prevent>
+      <div class="cart-heading">
+        <h2 id="cart-title">Your cart</h2>
+        <form method="dialog"><button class="cart-close" aria-label="Close cart">Close</button></form>
+      </div>
+      <p>Practice order for this class project. No payment or pickup.</p>
+      <p id="cart-message" role="status">Your cart is empty.</p>
+      <ul id="cart-lines"></ul>
+      <div class="cart-heading cart-total"><strong>Total</strong><strong id="cart-total">$0.00</strong></div>
+      <button id="finish-order" class="btn btn-green" type="button" disabled>Place demo order</button>
+    </dialog>
   </main>
 
   <footer class="site-footer">
@@ -317,5 +329,6 @@
   <script src="js/main.js"></script>
   <script src="js/animations.js"></script>
   <script src="js/menu.js"></script>
+  <script src="js/menu-cart.js"></script>
 </body>
 </html>

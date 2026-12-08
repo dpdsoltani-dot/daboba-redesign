@@ -3,6 +3,9 @@ const chips = document.querySelectorAll(".menu-chips button");
 const menuGroups = document.querySelectorAll(".menu-group");
 const resultCount = document.querySelector("#menu-count");
 const emptyMessage = document.querySelector("#menu-empty");
+// Keep order buttons and size selectors out of the searchable drink descriptions.
+const menuText = new Map(Array.from(document.querySelectorAll(".menu-item"),
+  drink => [drink, drink.textContent.toLowerCase()]));
 
 // A category link can preselect a chip. Unknown categories show the full menu.
 const requested = new URLSearchParams(location.search).get("cat");
@@ -22,7 +25,7 @@ function filterMenu() {
     let hasMatch = false;
     for (const drink of group.querySelectorAll(".menu-item")) {
       // Search the visible menu text, including flavor choices and dietary tags.
-      drink.hidden = !(matchesCategory && drink.textContent.toLowerCase().includes(query));
+      drink.hidden = !(matchesCategory && menuText.get(drink).includes(query));
       if (!drink.hidden) {
         visible.push(drink);
         hasMatch = true;

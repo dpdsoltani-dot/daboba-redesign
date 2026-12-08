@@ -59,3 +59,50 @@
 .menu-group h2 { margin-bottom: 1rem; }
 .menu-item .price { margin-top: .75rem; }
 #menu-count { margin: 0; }
+
+.cart-launch {
+  position: fixed;
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  right: 1rem;
+  z-index: 45;
+  box-shadow: var(--shadow);
+}
+.drink-order, .cart-heading, #cart-lines li div {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+.drink-order { margin-top: 1rem; }
+.drink-order select, .drink-order button, #order-cart button {
+  min-height: 44px;
+  padding: .45rem .85rem;
+  font: inherit;
+  border: 1px solid var(--green);
+  border-radius: .75rem;
+}
+.drink-order select, .cart-close, #cart-lines button {
+  color: var(--green-dark);
+  background: var(--card);
+}
+.drink-order button { color: white; background: var(--green); }
+.drink-order button, #order-cart button, .cart-launch { cursor: pointer; }
+#order-cart {
+  margin: auto;
+  width: min(32rem, calc(100% - 2rem));
+  max-height: 84vh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: clamp(1rem, 4vw, 2rem);
+  border: 0;
+  border-radius: var(--radius);
+  background: var(--card);
+  color: var(--green-dark);
+}
+#order-cart::backdrop { background: rgb(8 49 31 / 60%); }
+.cart-heading { justify-content: space-between; }
+#cart-lines { padding: 0; list-style: none; }
+#cart-lines li { display: grid; gap: .35rem; border-top: 1px solid var(--paper); padding: .8rem 0; }
+#cart-lines button { min-width: 44px; }
+.cart-total { border-top: 1px solid var(--muted); padding: 1rem 0; }
+#finish-order:disabled { opacity: .55; cursor: default; }

@@ -27,6 +27,7 @@ Everyone fills in **their own** section, on their own branch.
 | Tool | What I asked for | What I tested / changed myself |
 |---|---|---|
 | OpenAI Codex | Build the searchable drink menu, check the filters in Chrome, and push my developer branch. | Codex ran the browser checks. Personal testing and changes have not been recorded. |
+| OpenAI Codex | Add a demo order cart to the menu with size choices and a running total. | Codex checked prices, quantities, flavors, removal, and demo checkout in Chrome. |
 
 ## Content Specialist: Andre' Thompson
 | Tool | What I asked for | What I tested / changed myself |
